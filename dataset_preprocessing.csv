@@ -1,0 +1,466 @@
+Wilayah_1,Wilayah_2,Wilayah_3,Wilayah_4,Bulan,Download_Mbps,Upload_Mbps,Kualitas
+Aceh,ACEH BARAT DAYA,sama,ACEH BARAT DAYA,Agustus,98.0922222,20.0894444,Tinggi
+Aceh,ACEH BESAR,sama,ACEH BESAR,November,94.90083039,37.76636449,Tinggi
+Aceh,ACEH SELATAN,sama,ACEH SELATAN,September,59.4988889,17.2516667,Sedang
+Aceh,ACEH SINGKIL,sama,ACEH SINGKIL,Oktober,65.95833333,17.48444444,Sedang
+Aceh,ACEH TAMIANG,sama,ACEH TAMIANG,Oktober,85.21777778,26.38444444,Tinggi
+Aceh,ACEH TENGGARA,sama,ACEH TENGGARA,November,32.52052632,21.24,Rendah
+Aceh,ACEH TIMUR,sama,ACEH TIMUR,Agustus,82.3763158,35.2636842,Tinggi
+Aceh,BIREUEN,sama,BIREUEN,Oktober,94.95869565,30.30565217,Tinggi
+Aceh,Kota Banda Aceh,sama,Kota Banda Aceh,September,41.9952941,14.0147059,Rendah
+Aceh,KOTA LANGSA,sama,KOTA LANGSA,Agustus,82.5926667,24.8233333,Tinggi
+Aceh,KOTA LANGSA,sama,KOTA LANGSA,Oktober,78.71666667,25.10111111,Tinggi
+Aceh,PIDIE JAYA,sama,PIDIE JAYA,Oktober,105.6145,26.0075,Tinggi
+Aceh,KOTA SUBULUSSALAM,sama,KOTA SUBULUSSALAM,September,59.2776471,20.6670588,Sedang
+Aceh,KOTA SUBULUSSALAM,sama,KOTA SUBULUSSALAM,Oktober,61.03,19.5975,Sedang
+Aceh,NAGAN RAYA,sama,NAGAN RAYA,Agustus,92.5004762,24.5447619,Tinggi
+Aceh,PIDIE,sama,PIDIE,November,76.70801699,26.66516819,Tinggi
+Aceh,SIMEULUE,sama,SIMEULUE,November,77.34461538,10.29307692,Tinggi
+Bali,Badung,sama,Badung,Maret,97.7229165,27.70625,Tinggi
+Bali,Badung,sama,Badung,September,84.2571429,26.3080952,Tinggi
+Bali,BANGLI,sama,BANGLI,Maret,96.74875,33.6570833,Tinggi
+Bali,BANGLI,sama,BANGLI,Oktober,91.54,30.29,Tinggi
+Bali,BULELENG,sama,BULELENG,Maret,57.7986111,22.8718056,Rendah
+Bali,BULELENG,sama,BULELENG,Oktober,81.96533333,17.10266667,Tinggi
+Bali,GIANYAR,sama,GIANYAR,April,76.8769097,27.473316,Tinggi
+Bali,GIANYAR,sama,GIANYAR,September,77.1988889,22.7933333,Tinggi
+Bali,JEMBRANA,sama,JEMBRANA,Maret,59.9783333,16.91125,Sedang
+Bali,JEMBRANA,sama,JEMBRANA,Oktober,74.86818182,14.39636364,Sedang
+Bali,KARANGASEM,sama,KARANGASEM,April,46.263875,22.6726458,Rendah
+Bali,KARANGASEM,sama,KARANGASEM,September,82.0433333,29.6044444,Tinggi
+Bali,KLUNGKUNG,sama,KLUNGKUNG,April,53.4911905,14.8432437,Rendah
+Bali,KLUNGKUNG,sama,KLUNGKUNG,September,86.7655556,31.5822222,Tinggi
+Bali,TABANAN,sama,TABANAN,Maret,31.6541667,5.435,Rendah
+Bali,TABANAN,sama,TABANAN,April,71.1958819,26.702125,Sedang
+Bali,TABANAN,sama,TABANAN,Oktober,60.32238095,19.81619048,Sedang
+Bali,Kota Denpasar,sama,Kota Denpasar,Maret,78.73125,23.5635417,Tinggi
+Bali,Kota Denpasar,sama,Kota Denpasar,September,72.5708333,26.6279167,Sedang
+Banten,KOTA CILEGON,sama,KOTA CILEGON,Maret,47.355,29.6375,Rendah
+Banten,KOTA CILEGON,sama,KOTA CILEGON,April,45.5783333,25.2158333,Rendah
+Banten,KOTA CILEGON,sama,KOTA CILEGON,Juni,66.0296818,23.3021494,Sedang
+Banten,KOTA SERANG,sama,KOTA SERANG,Maret,56.35,24.6775,Rendah
+Banten,KOTA SERANG,sama,KOTA SERANG,April,58.109375,22.458125,Sedang
+Banten,Kota Tangerang,sama,Kota Tangerang,Maret,44.8907678,15.3782498,Rendah
+Banten,Kota Tangerang,sama,Kota Tangerang,April,53.3291667,15.835,Rendah
+Banten,Kota Tangerang Selatan,sama,Kota Tangerang Selatan,Juli,74.3674995,18.9381245,Sedang
+Banten,LEBAK,sama,LEBAK,April,54.8465151,14.9312158,Rendah
+Banten,LEBAK,sama,LEBAK,Juli,65.149375,21.895625,Sedang
+Banten,PANDEGLANG,sama,PANDEGLANG,Mei,67.966875,27.809375,Sedang
+Banten,SERANG,sama,SERANG,Maret,70.9767363,30.3909483,Sedang
+Banten,SERANG,sama,SERANG,Juni,71.7581363,30.7818528,Sedang
+Banten,Tangerang,sama,Tangerang,Maret,40.3559325,17.6719513,Rendah
+Banten,Tangerang,sama,Tangerang,April,58.1875,21.825,Sedang
+Bengkulu,BENGKULU SELATAN,sama,BENGKULU SELATAN,Agustus,70.0877778,18.3122222,Sedang
+Bengkulu,BENGKULU TENGAH,sama,BENGKULU TENGAH,September,88.1133333,28.0722222,Tinggi
+Bengkulu,BENGKULU UTARA,sama,BENGKULU UTARA,September,83.0766667,29.1177778,Tinggi
+Bengkulu,BENGKULU UTARA,sama,BENGKULU UTARA,November,44.355,6.97,Rendah
+Bengkulu,KAUR,sama,KAUR,Agustus,88.3675,21.08,Tinggi
+Bengkulu,KEPAHIANG,sama,KEPAHIANG,Oktober,59.50333333,18.21166667,Sedang
+Bengkulu,KOTA BENGKULU,sama,KOTA BENGKULU,Oktober,51.31944444,30.86277778,Rendah
+Bengkulu,REJANG LEBONG,sama,REJANG LEBONG,Oktober,61.64333333,38.125,Sedang
+Bengkulu,SELUMA,sama,SELUMA,Oktober,49.35,18.17875,Rendah
+Bengkulu,LEBONG,sama,LEBONG,September,55.2744444,24.7266667,Rendah
+Bengkulu,MUKO MUKO,sama,MUKO MUKO,November,76.25272727,19.21909091,Tinggi
+Daerah Istimewa Yogyakarta,BANTUL,sama,BANTUL,Maret,35.8333333,17.9166667,Rendah
+Daerah Istimewa Yogyakarta,BANTUL,sama,BANTUL,April,59.9173333,17.6386667,Sedang
+Daerah Istimewa Yogyakarta,GUNUNGKIDUL,sama,GUNUNGKIDUL,Maret,101.233333,28.6,Tinggi
+Daerah Istimewa Yogyakarta,GUNUNGKIDUL,sama,GUNUNGKIDUL,April,39.135,13.66625,Rendah
+Daerah Istimewa Yogyakarta,GUNUNGKIDUL,sama,GUNUNGKIDUL,Oktober,58.671,19.071,Sedang
+Daerah Istimewa Yogyakarta,Kota Yogyakarta,sama,Kota Yogyakarta,Maret,75.6418519,29.7803704,Tinggi
+Daerah Istimewa Yogyakarta,Kota Yogyakarta,sama,Kota Yogyakarta,April,51.2836111,22.6827778,Rendah
+Daerah Istimewa Yogyakarta,Kota Yogyakarta,sama,Kota Yogyakarta,September,48.37125,25.144375,Rendah
+Daerah Istimewa Yogyakarta,Kota Yogyakarta,sama,Kota Yogyakarta,Desember,58.03431818,33.97136364,Rendah
+Daerah Istimewa Yogyakarta,KULON PROGO,sama,KULON PROGO,Maret,56.5166667,25.56,Rendah
+Daerah Istimewa Yogyakarta,KULON PROGO,sama,KULON PROGO,April,38.6808333,18.2291667,Rendah
+Daerah Istimewa Yogyakarta,KULON PROGO,sama,KULON PROGO,Agustus,70.405,18.47,Sedang
+Daerah Istimewa Yogyakarta,SLEMAN,sama,SLEMAN,Maret,58.4166667,19.2941667,Sedang
+Daerah Istimewa Yogyakarta,SLEMAN,sama,SLEMAN,April,52.1935439,22.8987387,Rendah
+Daerah Istimewa Yogyakarta,SLEMAN,sama,SLEMAN,November,65.03909091,28.38568182,Sedang
+Daerah Istimewa Yogyakarta,SLEMAN,sama,SLEMAN,Desember,75.87291667,43.8075,Tinggi
+DKI Jakarta,Kota Adm. Jakarta Barat,beda,Kota Adm Jakarta Barat,Maret,92.345,34.08375,Tinggi
+DKI Jakarta,Kota Adm. Jakarta Pusat,beda,Kota Adm Jakarta Pusat,Maret,68.3458353,24.009333,Sedang
+DKI Jakarta,Kota Adm. Jakarta Pusat,beda,Kota Adm Jakarta Pusat,April,78.2022604,26.4096229,Tinggi
+DKI Jakarta,Kota Adm. Jakarta Selatan,beda,Kota Adm Jakarta Selatan,April,80.3054716,28.0810449,Tinggi
+DKI Jakarta,Kota Adm. Jakarta Timur,beda,Kota Adm Jakarta Timur,Maret,80.4465625,28.4509375,Tinggi
+DKI Jakarta,Kota Adm. Jakarta Utara,beda,Kota Adm Jakarta Utara,April,68.6283982,20.0212316,Sedang
+DKI Jakarta,ADM. KEP. SERIBU,sama,ADM. KEP. SERIBU,Oktober,61.74091093,21.98409083,Sedang
+Gorontalo,GORONTALO,sama,GORONTALO,September,65.1933333,19.5008333,Sedang
+Gorontalo,KOTA GORONTALO,sama,KOTA GORONTALO,Oktober,65.11664799,33.58851336,Sedang
+Jambi,BATANGHARI,sama,BATANGHARI,September,59.8319005,19.9262862,Sedang
+Jambi,BUNGO,sama,BUNGO,Desember,44.53524339,18.24090381,Rendah
+Jambi,KERINCI,sama,KERINCI,November,62.35238368,18.82583064,Sedang
+Jambi,TANJUNG JABUNG BARAT,sama,TANJUNG JABUNG BARAT,Oktober,79.7325359,23.84791586,Tinggi
+Jambi,KOTA JAMBI,sama,KOTA JAMBI,Oktober,67.50726497,32.11748867,Sedang
+Jambi,KOTA SUNGAI PENUH,sama,KOTA SUNGAI PENUH,November,37.52043442,16.7620919,Rendah
+Jambi,MERANGIN,sama,MERANGIN,Oktober,48.63175311,18.49010936,Rendah
+Jambi,TANJUNG JABUNG TIMUR,sama,TANJUNG JABUNG TIMUR,November,71.63481383,19.85032938,Sedang
+Jambi,TEBO,sama,TEBO,November,55.37537943,21.6248805,Rendah
+Jawa Barat,Bandung,sama,Bandung,Maret,25.9875,27.7625,Rendah
+Jawa Barat,Bandung,sama,Bandung,April,56.098125,31.6575,Rendah
+Jawa Barat,Bandung,sama,Bandung,Desember,75.35916667,33.2275,Sedang
+Jawa Barat,Bandung Barat,sama,Bandung Barat,Maret,30.16,22.4625,Rendah
+Jawa Barat,Bandung Barat,sama,Bandung Barat,Agustus,55.1833333,26.8922222,Rendah
+Jawa Barat,Bekasi,sama,Bekasi,April,47.5562443,19.4545573,Rendah
+Jawa Barat,BOGOR,sama,BOGOR,April,66.5294435,21.5050542,Sedang
+Jawa Barat,CIAMIS,sama,CIAMIS,Mei,87.301875,33.66625,Tinggi
+Jawa Barat,CIREBON,sama,CIREBON,Juli,73.42125,24.139375,Sedang
+Jawa Barat,GARUT,sama,GARUT,November,83.36333333,26.69416667,Tinggi
+Jawa Barat,Karawang,sama,Karawang,April,48.7475,28.525,Rendah
+Jawa Barat,Karawang,sama,Karawang,Agustus,113.2125,47.555,Tinggi
+Jawa Barat,Kota Bandung,sama,Kota Bandung,Maret,79.84,27.485,Tinggi
+Jawa Barat,Kota Bandung,sama,Kota Bandung,April,80.24375,26.95375,Tinggi
+Jawa Barat,Kota Bandung,sama,Kota Bandung,Mei,47.2358333,22.5494444,Rendah
+Jawa Barat,Kota Bandung,sama,Kota Bandung,Juli,56.545,18.4875,Rendah
+Jawa Barat,Kota Bandung,sama,Kota Bandung,Agustus,80.4290476,42.9219048,Tinggi
+Jawa Barat,KOTA BANJAR,sama,KOTA BANJAR,Mei,51.035,23.373125,Rendah
+Jawa Barat,KOTA BEKASI,sama,KOTA BEKASI,April,64.9114479,34.8215592,Sedang
+Jawa Barat,Kota Bogor,sama,Kota Bogor,April,36.6929119,17.7565485,Rendah
+Jawa Barat,Kota Bogor,sama,Kota Bogor,Mei,64.355,24.5,Sedang
+Jawa Barat,Kota Cimahi,sama,Kota Cimahi,April,17.39,12.1975,Rendah
+Jawa Barat,Kota Cimahi,sama,Kota Cimahi,Mei,63.341575,28.5499441,Sedang
+Jawa Barat,KOTA CIREBON,sama,KOTA CIREBON,April,82.5025,26.5975,Tinggi
+Jawa Barat,KOTA CIREBON,sama,KOTA CIREBON,Juli,64.7925,28.8175,Sedang
+Jawa Barat,Kota Depok,sama,Kota Depok,Maret,72.71125,26.416875,Sedang
+Jawa Barat,CIANJUR,sama,CIANJUR,Oktober,85.24133333,29.08266667,Tinggi
+Jawa Barat,INDRAMAYU,sama,INDRAMAYU,April,25.395,21.92,Rendah
+Jawa Barat,INDRAMAYU,sama,INDRAMAYU,Oktober,83.26166667,41.93166667,Tinggi
+Jawa Barat,KOTA SUKABUMI,sama,KOTA SUKABUMI,November,70.09222222,26.57222222,Sedang
+Jawa Barat,KOTA TASIKMALAYA,sama,KOTA TASIKMALAYA,April,68.8102006,30.6922277,Sedang
+Jawa Barat,KUNINGAN,sama,KUNINGAN,November,78.57583333,27.75,Tinggi
+Jawa Barat,SUKABUMI,sama,SUKABUMI,Oktober,117.7975,31.32166667,Tinggi
+Jawa Barat,SUKABUMI,sama,SUKABUMI,November,123.4188889,41.60111111,Tinggi
+Jawa Barat,MAJALENGKA,sama,MAJALENGKA,Maret,73.1891667,28.34,Sedang
+Jawa Barat,PANGANDARAN,sama,PANGANDARAN,September,53.795,18.5033333,Rendah
+Jawa Barat,PURWAKARTA,sama,PURWAKARTA,Maret,72.990625,26.60125,Sedang
+Jawa Barat,PURWAKARTA,sama,PURWAKARTA,November,97.97666667,30.19,Tinggi
+Jawa Barat,SUBANG,sama,SUBANG,Agustus,60.1641667,31.5241667,Sedang
+Jawa Barat,Sumedang,sama,Sumedang,April,50.45375,19.9275,Rendah
+Jawa Barat,TASIKMALAYA,sama,TASIKMALAYA,April,42.6436057,18.5896983,Rendah
+Jawa Tengah,BANYUMAS,sama,BANYUMAS,Oktober,59.07809422,13.20905006,Sedang
+Jawa Tengah,BATANG,sama,BATANG,Maret,109.525,35.3258323,Tinggi
+Jawa Tengah,BATANG,sama,BATANG,September,79.8131111,32.9381852,Tinggi
+Jawa Tengah,BATANG,sama,BATANG,Desember,154.4402906,38.03014701,Tinggi
+Jawa Tengah,BLORA,sama,BLORA,November,91.23185406,22.36019841,Tinggi
+Jawa Tengah,BOYOLALI,sama,BOYOLALI,Maret,51.45,18.655,Rendah
+Jawa Tengah,BOYOLALI,sama,BOYOLALI,Mei,61.738,20.725,Sedang
+Jawa Tengah,BOYOLALI,sama,BOYOLALI,Desember,125.8302707,43.77686674,Tinggi
+Jawa Tengah,BREBES,sama,BREBES,Maret,30.8752496,21.0545831,Rendah
+Jawa Tengah,BREBES,sama,BREBES,Oktober,66.32455226,20.8832098,Sedang
+Jawa Tengah,BREBES,sama,BREBES,Desember,69.51752525,27.21195707,Sedang
+Jawa Tengah,CILACAP,sama,CILACAP,Oktober,90.18502024,40.70801709,Tinggi
+Jawa Tengah,DEMAK,sama,DEMAK,Oktober,100.6088889,39.235,Tinggi
+Jawa Tengah,DEMAK,sama,DEMAK,Desember,73.48564815,36.99666667,Sedang
+Jawa Tengah,GROBOGAN,sama,GROBOGAN,Oktober,89.6371135,23.9839098,Tinggi
+Jawa Tengah,KENDAL,sama,KENDAL,September,95.2184817,41.5632356,Tinggi
+Jawa Tengah,KENDAL,sama,KENDAL,Desember,67.58685897,29.62128205,Sedang
+Jawa Tengah,JEPARA,sama,JEPARA,Juli,61.771,21.808,Sedang
+Jawa Tengah,JEPARA,sama,JEPARA,Desember,80.67111111,27.24944444,Tinggi
+Jawa Tengah,KARANGANYAR,sama,KARANGANYAR,April,69.9596174,21.0839977,Sedang
+Jawa Tengah,KARANGANYAR,sama,KARANGANYAR,Desember,102.5625,35.45505952,Tinggi
+Jawa Tengah,KOTA PEKALONGAN,sama,KOTA PEKALONGAN,September,65.9838588,21.8266505,Sedang
+Jawa Tengah,KOTA PEKALONGAN,sama,KOTA PEKALONGAN,Desember,44.39361111,21.79972222,Rendah
+Jawa Tengah,KOTA TEGAL,sama,KOTA TEGAL,Oktober,94.8868254,32.08561905,Tinggi
+Jawa Tengah,KOTA TEGAL,sama,KOTA TEGAL,Desember,85.2575,28.12287037,Tinggi
+Jawa Tengah,Klaten,sama,Klaten,Maret,35.2666667,17.3433333,Rendah
+Jawa Tengah,Klaten,sama,Klaten,April,40.3325,20.2875,Rendah
+Jawa Tengah,Klaten,sama,Klaten,Juli,73.5033333,33.0346667,Sedang
+Jawa Tengah,KUDUS,sama,KUDUS,Oktober,95.22438902,39.34178929,Tinggi
+Jawa Tengah,PEKALONGAN,sama,PEKALONGAN,September,84.6044932,25.0627018,Tinggi
+Jawa Tengah,PEKALONGAN,sama,PEKALONGAN,Desember,72.29583333,27.4,Sedang
+Jawa Tengah,PEMALANG,sama,PEMALANG,September,83.1262762,27.3481703,Tinggi
+Jawa Tengah,PEMALANG,sama,PEMALANG,Desember,86.02642857,30.0535119,Tinggi
+Jawa Tengah,KOTA MAGELANG,sama,KOTA MAGELANG,Juli,55.594,19.271,Rendah
+Jawa Tengah,TEGAL,sama,TEGAL,Maret,56.8216667,20.7358327,Rendah
+Jawa Tengah,TEGAL,sama,TEGAL,Oktober,48.53401307,14.49023747,Rendah
+Jawa Tengah,TEGAL,sama,TEGAL,Desember,75.31654321,22.44098765,Sedang
+Jawa Tengah,TEMANGGUNG,sama,TEMANGGUNG,Oktober,112.2347222,44.57694444,Tinggi
+Jawa Tengah,WONOSOBO,sama,WONOSOBO,Oktober,27.18333333,15.92333333,Rendah
+Jawa Tengah,KOTA SALATIGA,sama,KOTA SALATIGA,Maret,69.3,22.925,Sedang
+Jawa Tengah,KOTA SALATIGA,sama,KOTA SALATIGA,Mei,66.2745,22.5645,Sedang
+Jawa Tengah,KOTA SALATIGA,sama,KOTA SALATIGA,Desember,86.15833333,15.25166667,Tinggi
+Jawa Tengah,Kota Semarang,sama,Kota Semarang,Maret,68.9217111,32.6067837,Sedang
+Jawa Tengah,Kota Semarang,sama,Kota Semarang,April,56.0994444,29.3998611,Rendah
+Jawa Tengah,Kota Surakarta,sama,Kota Surakarta,Maret,47.1666667,12.9966667,Rendah
+Jawa Tengah,Kota Surakarta,sama,Kota Surakarta,April,39.445,20.02,Rendah
+Jawa Tengah,Kota Surakarta,sama,Kota Surakarta,Agustus,43.0206667,20.7606667,Rendah
+Jawa Tengah,Kota Surakarta,sama,Kota Surakarta,Desember,58.827,34.8195,Sedang
+Jawa Tengah,KEBUMEN,sama,KEBUMEN,Maret,24.7666667,23.6,Rendah
+Jawa Tengah,KEBUMEN,sama,KEBUMEN,April,36.5575,19.0275,Rendah
+Jawa Tengah,KEBUMEN,sama,KEBUMEN,September,62.1214286,20.6057143,Sedang
+Jawa Tengah,Magelang,sama,Magelang,Juli,57.0269231,19.2433333,Rendah
+Jawa Tengah,WONOGIRI,sama,WONOGIRI,Maret,51.85,25.7133333,Rendah
+Jawa Tengah,WONOGIRI,sama,WONOGIRI,April,38.345,13.9925,Rendah
+Jawa Tengah,WONOGIRI,sama,WONOGIRI,Oktober,106.7565,46.131,Tinggi
+Jawa Tengah,PATI,sama,PATI,Juli,64.923,21.4405,Sedang
+Jawa Tengah,PURWOREJO,sama,PURWOREJO,Maret,30.7,14.8025,Rendah
+Jawa Tengah,PURWOREJO,sama,PURWOREJO,April,36.3825,18.86,Rendah
+Jawa Tengah,PURWOREJO,sama,PURWOREJO,November,64.09,23.9985,Sedang
+Jawa Tengah,SEMARANG,sama,SEMARANG,Maret,75.1458333,14.3825,Sedang
+Jawa Tengah,SEMARANG,sama,SEMARANG,Mei,55.765,22.2755,Rendah
+Jawa Tengah,SEMARANG,sama,SEMARANG,Desember,138.3650327,19.70812273,Tinggi
+Jawa Tengah,SRAGEN,sama,SRAGEN,April,64.2187763,22.2731649,Sedang
+Jawa Tengah,SRAGEN,sama,SRAGEN,November,118.3981481,41.81018519,Tinggi
+Jawa Tengah,SRAGEN,sama,SRAGEN,Desember,76.77219227,23.5417009,Tinggi
+Jawa Tengah,SUKOHARJO,sama,SUKOHARJO,April,48.6400304,21.5895476,Rendah
+Jawa Timur,BANGKALAN,sama,BANGKALAN,Oktober,82.36605933,36.71058264,Tinggi
+Jawa Timur,BANYUWANGI,sama,BANYUWANGI,September,73.3698293,30.6678327,Sedang
+Jawa Timur,BLITAR,sama,BLITAR,November,84.74181428,25.41588017,Tinggi
+Jawa Timur,BONDOWOSO,sama,BONDOWOSO,Oktober,86.819172,27.49973265,Tinggi
+Jawa Timur,GRESIK,sama,GRESIK,Oktober,62.20650871,41.30113779,Sedang
+Jawa Timur,GRESIK,sama,GRESIK,Desember,76.11708713,44.12955198,Tinggi
+Jawa Timur,KOTA KEDIRI,sama,KOTA KEDIRI,Oktober,76.84118827,31.08032033,Tinggi
+Jawa Timur,JEMBER,sama,JEMBER,Oktober,93.26282062,30.76084849,Tinggi
+Jawa Timur,KEDIRI,sama,KEDIRI,November,90.97623731,35.47873392,Tinggi
+Jawa Timur,KOTA BATU,sama,KOTA BATU,September,78.1116667,33.0616667,Tinggi
+Jawa Timur,KOTA BLITAR,sama,KOTA BLITAR,November,86.88983236,36.28496089,Tinggi
+Jawa Timur,LAMONGAN,sama,LAMONGAN,Oktober,92.61496484,39.6197901,Tinggi
+Jawa Timur,MAGETAN,sama,MAGETAN,Oktober,95.63545626,31.44392741,Tinggi
+Jawa Timur,KOTA MADIUN,sama,KOTA MADIUN,November,103.934467,46.39631656,Tinggi
+Jawa Timur,KOTA MALANG,sama,KOTA MALANG,Oktober,50.41628339,32.42170313,Rendah
+Jawa Timur,KOTA MOJOKERTO,sama,KOTA MOJOKERTO,Juli,58.2444444,23.77,Sedang
+Jawa Timur,KOTA PASURUAN,sama,KOTA PASURUAN,Agustus,63.5833333,34.2973333,Sedang
+Jawa Timur,KOTA PROBOLINGGO,sama,KOTA PROBOLINGGO,Agustus,45.6190476,22.0628571,Rendah
+Jawa Timur,Kota Surabaya,sama,Kota Surabaya,Mei,53.7523077,17.3176923,Rendah
+Jawa Timur,NGAWI,sama,NGAWI,Oktober,94.7103494,38.83564244,Tinggi
+Jawa Timur,LUMAJANG,sama,LUMAJANG,Oktober,111.2447249,29.53358048,Tinggi
+Jawa Timur,MADIUN,sama,MADIUN,Agustus,67.9344444,30.6788889,Sedang
+Jawa Timur,TUBAN,sama,TUBAN,September,63.5608012,26.0524872,Sedang
+Jawa Timur,MALANG,sama,MALANG,September,86.48988,23.6195685,Tinggi
+Jawa Timur,MOJOKERTO,sama,MOJOKERTO,Juli,47.5391667,18.2725,Rendah
+Jawa Timur,NGANJUK,sama,NGANJUK,Agustus,76.765,32.6358333,Tinggi
+Jawa Timur,PACITAN,sama,PACITAN,November,96.06374257,40.92005284,Tinggi
+Jawa Timur,PAMEKASAN,sama,PAMEKASAN,November,91.12343072,29.89947343,Tinggi
+Jawa Timur,PASURUAN,sama,PASURUAN,Juli,56.725,21.2413333,Rendah
+Jawa Timur,PONOROGO,sama,PONOROGO,November,107.7237195,37.14821479,Tinggi
+Jawa Timur,PROBOLINGGO,sama,PROBOLINGGO,Agustus,46.6793333,21.5473333,Rendah
+Jawa Timur,PROBOLINGGO,sama,PROBOLINGGO,Desember,125.9299119,46.67330915,Tinggi
+Jawa Timur,SAMPANG,sama,SAMPANG,November,87.44309872,32.7212334,Tinggi
+Jawa Timur,SITUBONDO,sama,SITUBONDO,Oktober,91.47374828,26.55975093,Tinggi
+Jawa Timur,TRENGGALEK,sama,TRENGGALEK,Desember,103.5169636,40.22428737,Tinggi
+Jawa Timur,TULUNGAGUNG,sama,TULUNGAGUNG,November,96.31167062,26.87096506,Tinggi
+Kalimantan Barat,BENGKAYANG,sama,BENGKAYANG,Oktober,97.59326667,27.01681667,Tinggi
+Kalimantan Barat,KAYONG UTARA,sama,KAYONG UTARA,November,120.0831481,30.64759259,Tinggi
+Kalimantan Barat,KETAPANG,sama,KETAPANG,November,145.7967262,45.29166667,Tinggi
+Kalimantan Barat,KOTA PONTIANAK,sama,KOTA PONTIANAK,Juli,67.1023438,29.3202603,Sedang
+Kalimantan Barat,KOTA PONTIANAK,sama,KOTA PONTIANAK,September,48.0266667,33.1033333,Rendah
+Kalimantan Barat,KOTA SINGKAWANG,sama,KOTA SINGKAWANG,September,64.2413572,28.2484244,Sedang
+Kalimantan Barat,KUBU RAYA,sama,KUBU RAYA,Oktober,53.80322962,20.14269246,Rendah
+Kalimantan Barat,MELAWI,sama,MELAWI,Oktober,78.59210227,20.34969075,Tinggi
+Kalimantan Barat,SAMBAS,sama,SAMBAS,September,107.123211,32.9403603,Tinggi
+Kalimantan Barat,SANGGAU,sama,SANGGAU,Oktober,65.23,24.82083333,Sedang
+Kalimantan Barat,SINTANG,sama,SINTANG,Oktober,72.55217758,24.2610797,Sedang
+Kalimantan Barat,MEMPAWAH,sama,MEMPAWAH,Oktober,80.06746032,20.78859127,Tinggi
+Kalimantan Barat,SEKADAU,sama,SEKADAU,Mei,47.9431249,30.7124997,Rendah
+Kalimantan Selatan,BALANGAN,sama,BALANGAN,November,54.37066667,28.27933333,Rendah
+Kalimantan Selatan,BANJAR,sama,BANJAR,Juni,60.3752632,29.1694737,Sedang
+Kalimantan Selatan,BARITO KUALA,sama,BARITO KUALA,Oktober,57.822,22.46133333,Rendah
+Kalimantan Selatan,HULU SUNGAI TENGAH,sama,HULU SUNGAI TENGAH,Desember,61.69333333,27.24133333,Sedang
+Kalimantan Selatan,HULU SUNGAI UTARA,sama,HULU SUNGAI UTARA,Desember,76.84666667,22.71866667,Tinggi
+Kalimantan Selatan,KOTA BANJARBARU,sama,KOTA BANJARBARU,Juni,72.707,29.2265,Sedang
+Kalimantan Selatan,TABALONG,sama,TABALONG,November,65.61866667,25.86466667,Sedang
+Kalimantan Selatan,TANAH BUMBU,sama,TANAH BUMBU,September,57.7593333,20.5026667,Rendah
+Kalimantan Selatan,TANAH LAUT,sama,TANAH LAUT,September,76.8506667,22.9373333,Tinggi
+Kalimantan Selatan,TAPIN,sama,TAPIN,Oktober,62.328,22.99666667,Sedang
+Kalimantan Tengah,KAPUAS,sama,KAPUAS,Desember,70.053,14.423,Sedang
+Kalimantan Tengah,KOTA PALANGKARAYA,sama,KOTA PALANGKARAYA,Desember,72.31777778,25.76444444,Sedang
+Kalimantan Tengah,SUKAMARA,sama,SUKAMARA,Desember,73.42133333,31.962,Sedang
+Kalimantan Timur,Kota Balikpapan,sama,Kota Balikpapan,Desember,67.99536057,27.57447098,Sedang
+Kalimantan Timur,Kota Samarinda,sama,Kota Samarinda,November,71.07492565,26.25299783,Sedang
+Kalimantan Utara,BULUNGAN,sama,BULUNGAN,November,68.664,21.911,Sedang
+Kalimantan Utara,Kota Tarakan,sama,Kota Tarakan,November,68.76466667,35.846,Sedang
+Kalimantan Utara,MALINAU,sama,MALINAU,November,90.952,42.21933333,Tinggi
+Kalimantan Utara,MALINAU,sama,MALINAU,Desember,95.68,19.105,Tinggi
+Kalimantan Utara,NUNUKAN,sama,NUNUKAN,November,76.654,27.18533333,Tinggi
+Kalimantan Utara,NUNUKAN,sama,NUNUKAN,Desember,35.99,13.958,Rendah
+Kalimantan Utara,TANA TIDUNG,sama,TANA TIDUNG,November,87.57166667,39.75583333,Tinggi
+Kalimantan Utara,TANA TIDUNG,sama,TANA TIDUNG,Desember,63.84818182,21.85181818,Sedang
+Kepulauan Bangka Belitung,BANGKA BARAT,sama,BANGKA BARAT,November,86.41305556,20.155,Tinggi
+Kepulauan Bangka Belitung,BANGKA SELATAN,sama,BANGKA SELATAN,November,86.22939394,21.24787879,Tinggi
+Kepulauan Bangka Belitung,BELITUNG,sama,BELITUNG,November,99.62533333,33.68066667,Tinggi
+Kepulauan Bangka Belitung,BELITUNG TIMUR,sama,BELITUNG TIMUR,Desember,97.26363636,25.96787879,Tinggi
+Kepulauan Bangka Belitung,KOTA PANGKAL PINANG,sama,KOTA PANGKAL PINANG,Oktober,73.78350481,30.64475493,Sedang
+Kepulauan Bangka Belitung,BANGKA,sama,BANGKA,Oktober,67.21333333,19.38083333,Sedang
+Kepulauan Riau,BINTAN,sama,BINTAN,Mei,46.8235,9.9235,Rendah
+Kepulauan Riau,BINTAN,sama,BINTAN,Oktober,44.30736842,14.34263158,Rendah
+Kepulauan Riau,KARIMUN,sama,KARIMUN,Juli,57.2975,16.901,Rendah
+Kepulauan Riau,KARIMUN,sama,KARIMUN,September,88.6273333,21.322,Tinggi
+Kepulauan Riau,KEPULAUAN ANAMBAS,sama,KEPULAUAN ANAMBAS,Juli,78.7627778,19.2044444,Tinggi
+Kepulauan Riau,KOTA TANJUNG PINANG,sama,KOTA TANJUNG PINANG,September,64.7106667,16.9206667,Sedang
+Kepulauan Riau,NATUNA,sama,NATUNA,November,86.0655,15.933,Tinggi
+Kepulauan Riau,Kota Batam,sama,Kota Batam,Agustus,56.6236364,18.9581818,Rendah
+Kepulauan Riau,Kota Batam,sama,Kota Batam,September,48.3165217,17.423913,Rendah
+Kepulauan Riau,Kota Batam,sama,Kota Batam,Oktober,52.762,12.788,Rendah
+Kepulauan Riau,LINGGA,sama,LINGGA,Oktober,75.595,24.83333333,Sedang
+Lampung,Kota Bandar Lampung,sama,Kota Bandar Lampung,September,40.7826977,23.856192,Rendah
+Lampung,LAMPUNG BARAT,sama,LAMPUNG BARAT,November,47.08386359,17.12680982,Rendah
+Lampung,LAMPUNG SELATAN,sama,LAMPUNG SELATAN,Juli,54.1285703,17.0264286,Rendah
+Lampung,LAMPUNG TENGAH,sama,LAMPUNG TENGAH,November,47.00411984,13.45010813,Rendah
+Lampung,LAMPUNG TIMUR,sama,LAMPUNG TIMUR,Maret,41.3258503,15.732212,Rendah
+Lampung,PESAWARAN,sama,PESAWARAN,Agustus,66.9570475,23.0130892,Sedang
+Lampung,PESISIR BARAT,sama,PESISIR BARAT,November,50.04213829,15.55672446,Rendah
+Lampung,PRINGSEWU,sama,PRINGSEWU,November,73.95478212,26.86646567,Sedang
+Lampung,MESUJI,sama,MESUJI,September,46.9921667,27.55,Rendah
+Lampung,MESUJI,sama,MESUJI,Oktober,46.99522586,13.94584926,Rendah
+Lampung,KOTA METRO,sama,KOTA METRO,Oktober,37.17514632,27.65298034,Rendah
+Lampung,LAMPUNG UTARA,sama,LAMPUNG UTARA,Oktober,49.60706056,19.69762295,Rendah
+Lampung,TULANG BAWANG,sama,TULANG BAWANG,Oktober,50.60347522,22.37196951,Rendah
+Lampung,TANGGAMUS,sama,TANGGAMUS,November,47.47909754,17.98616391,Rendah
+Lampung,WAY KANAN,sama,WAY KANAN,Oktober,56.41137587,23.11779652,Rendah
+Lampung,TULANG BAWANG BARAT,sama,TULANG BAWANG BARAT,November,63.5419484,21.05172333,Sedang
+Maluku,KOTA TUAL,sama,KOTA TUAL,November,84.82204082,24.52591837,Tinggi
+Maluku,KOTA AMBON,sama,KOTA AMBON,November,60.0385744,21.23156845,Sedang
+Maluku,MALUKU TENGGARA,sama,MALUKU TENGGARA,November,78.03809524,20.285,Tinggi
+Maluku,KEPULAUAN TANIMBAR,sama,KEPULAUAN TANIMBAR,Oktober,70.93114035,25.25153509,Sedang
+Maluku,SERAM BAGIAN BARAT,sama,SERAM BAGIAN BARAT,November,69.83983141,16.02772603,Sedang
+Maluku,MALUKU TENGAH,sama,MALUKU TENGAH,Oktober,62.70323077,18.13385897,Sedang
+Maluku Utara,HALMAHERA TENGAH,sama,HALMAHERA TENGAH,Desember,55.50769231,39.56307692,Rendah
+Maluku Utara,PULAU MOROTAI,sama,PULAU MOROTAI,Desember,111.337931,31.40103448,Tinggi
+Maluku Utara,HALMAHERA UTARA,sama,HALMAHERA UTARA,Desember,110.75,26.91105263,Tinggi
+Maluku Utara,KOTA TIDORE KEPULAUAN,sama,KOTA TIDORE KEPULAUAN,November,79.78185185,21.35333333,Tinggi
+Maluku Utara,KOTA TIDORE KEPULAUAN,sama,KOTA TIDORE KEPULAUAN,Desember,103.3057143,27.24285714,Tinggi
+Nusa Tenggara Barat,BIMA,sama,BIMA,Oktober,66.91835821,27.00656716,Sedang
+Nusa Tenggara Barat,BIMA,sama,BIMA,Desember,59.2975,24.9725,Sedang
+Nusa Tenggara Barat,DOMPU,sama,DOMPU,Oktober,58.05761905,29.79190476,Rendah
+Nusa Tenggara Barat,DOMPU,sama,DOMPU,Desember,69.39310811,24.23540541,Sedang
+Nusa Tenggara Barat,KOTA BIMA,sama,KOTA BIMA,Oktober,60.6430303,27.97787879,Sedang
+Nusa Tenggara Barat,KOTA BIMA,sama,KOTA BIMA,Desember,66.98166667,32.61,Sedang
+Nusa Tenggara Barat,KOTA MATARAM,sama,KOTA MATARAM,Juli,42.980625,30.66125,Rendah
+Nusa Tenggara Barat,KOTA MATARAM,sama,KOTA MATARAM,Agustus,47.8884375,30.478125,Rendah
+Nusa Tenggara Barat,KOTA MATARAM,sama,KOTA MATARAM,November,78.70805556,35.32027778,Tinggi
+Nusa Tenggara Barat,Lombok Barat,sama,Lombok Barat,Mei,48.7265714,23.2942857,Rendah
+Nusa Tenggara Barat,Lombok Barat,sama,Lombok Barat,November,81.29259259,32.90740741,Tinggi
+Nusa Tenggara Barat,Lombok Tengah,sama,Lombok Tengah,Mei,60.4697915,18.0242261,Sedang
+Nusa Tenggara Barat,Lombok Tengah,sama,Lombok Tengah,Juli,49.7122222,27.2218182,Rendah
+Nusa Tenggara Barat,Lombok Tengah,sama,Lombok Tengah,November,81.6825,34.32916667,Tinggi
+Nusa Tenggara Barat,LOMBOK TIMUR,sama,LOMBOK TIMUR,Agustus,48.3638462,22.1546154,Rendah
+Nusa Tenggara Barat,LOMBOK TIMUR,sama,LOMBOK TIMUR,November,72.84581818,26.51927273,Sedang
+Nusa Tenggara Barat,LOMBOK UTARA,sama,LOMBOK UTARA,Mei,40.7047619,21.7395238,Rendah
+Nusa Tenggara Barat,LOMBOK UTARA,sama,LOMBOK UTARA,November,85.64368421,30.86894737,Tinggi
+Nusa Tenggara Barat,SUMBAWA,sama,SUMBAWA,September,71.4925333,24.9985333,Sedang
+Nusa Tenggara Barat,SUMBAWA,sama,SUMBAWA,Oktober,50.85333333,35.89,Rendah
+Nusa Tenggara Barat,SUMBAWA,sama,SUMBAWA,Desember,76.83666667,23.88666667,Tinggi
+Nusa Tenggara Barat,SUMBAWA BARAT,sama,SUMBAWA BARAT,September,80.9471429,30.0069643,Tinggi
+Nusa Tenggara Barat,SUMBAWA BARAT,sama,SUMBAWA BARAT,November,47.85333333,20.37666667,Rendah
+Nusa Tenggara Timur,SUMBA BARAT DAYA,sama,SUMBA BARAT DAYA,September,66.6873399,19.142869,Sedang
+Nusa Tenggara Timur,KOTA KUPANG,sama,KOTA KUPANG,November,64.56781815,23.11988097,Sedang
+Nusa Tenggara Timur,SUMBA BARAT,sama,SUMBA BARAT,September,77.1764444,29.612637,Tinggi
+Nusa Tenggara Timur,SABU RAIJUA,sama,SABU RAIJUA,Oktober,37.78177083,12.92682292,Rendah
+Nusa Tenggara Timur,ENDE,sama,ENDE,Oktober,37.05611905,26.48703175,Rendah
+Nusa Tenggara Timur,ROTE NDAO,sama,ROTE NDAO,September,78.4631818,33.3598939,Tinggi
+Papua,KOTA JAYAPURA,sama,KOTA JAYAPURA,Desember,73.77019369,29.65146538,Sedang
+Papua,KEPULAUAN YAPEN,sama,KEPULAUAN YAPEN,Desember,80.46595301,24.17181521,Tinggi
+Papua,BIAK NUMFOR,sama,BIAK NUMFOR,Oktober,73.46008247,33.89662684,Sedang
+Papua Barat Daya,RAJA AMPAT,sama,RAJA AMPAT,Desember,51.93923077,13.59538462,Rendah
+Papua Barat Daya,SORONG SELATAN,sama,SORONG SELATAN,November,61.874,25.698,Sedang
+Papua Pegunungan,YAHUKIMO,sama,YAHUKIMO,November,2.32,2.1975,Rendah
+Papua Pegunungan,JAYAWIJAYA,sama,JAYAWIJAYA,November,19.99676479,6.275894151,Rendah
+Papua Selatan,BOVEN DIGOEL,sama,BOVEN DIGOEL,Agustus,112.43875,17.4075,Tinggi
+Papua Selatan,ASMAT,sama,ASMAT,September,135.35,46.6475,Tinggi
+Papua Selatan,MAPPI,sama,MAPPI,September,3.065,2.3925,Rendah
+Papua Selatan,MERAUKE,sama,MERAUKE,Oktober,74.645,25.89375,Sedang
+Papua Tengah,NABIRE,sama,NABIRE,Desember,62.45844393,21.57211121,Sedang
+Riau,BENGKALIS,sama,BENGKALIS,September,112.648022,36.346452,Tinggi
+Riau,BENGKALIS,sama,BENGKALIS,Oktober,69.99455026,23.604186,Sedang
+Riau,INDRAGIRI HILIR,sama,INDRAGIRI HILIR,Oktober,52.68723575,21.87464917,Rendah
+Riau,INDRAGIRI HULU,sama,INDRAGIRI HULU,Oktober,76.02310744,27.8731157,Tinggi
+Riau,KAMPAR,sama,KAMPAR,November,59.97128788,27.94617045,Sedang
+Riau,KOTA DUMAI,sama,KOTA DUMAI,Oktober,56.35875421,16.14948653,Rendah
+Riau,Kota Pekanbaru,sama,Kota Pekanbaru,Desember,59.348125,33.7284375,Sedang
+Riau,KEPULAUAN MERANTI,sama,KEPULAUAN MERANTI,Oktober,73.43554293,13.19870581,Sedang
+Riau,PELALAWAN,sama,PELALAWAN,Oktober,53.02292593,29.25259259,Rendah
+Riau,ROKAN HULU,sama,ROKAN HULU,November,67.96592803,22.77117045,Sedang
+Riau,SIAK,sama,SIAK,Oktober,73.38173611,20.80477778,Sedang
+Sulawesi Barat,MAJENE,sama,MAJENE,Oktober,58.75103205,12.25055128,Sedang
+Sulawesi Barat,MAMASA,sama,MAMASA,Oktober,85.42902124,23.50514697,Tinggi
+Sulawesi Barat,MAMUJU,sama,MAMUJU,September,96.955,20.399375,Tinggi
+Sulawesi Barat,MAMUJU,sama,MAMUJU,November,76.90928571,14.47928571,Tinggi
+Sulawesi Barat,MAMUJU TENGAH,sama,MAMUJU TENGAH,Oktober,71.85673933,9.168559833,Sedang
+Sulawesi Barat,PASANGKAYU,sama,PASANGKAYU,Oktober,59.87355355,15.07428131,Sedang
+Sulawesi Barat,POLEWALI MANDAR,sama,POLEWALI MANDAR,Oktober,81.72794726,19.42869213,Tinggi
+Sulawesi Barat,POLEWALI MANDAR,sama,POLEWALI MANDAR,November,100.4457143,30.1652381,Tinggi
+Sulawesi Selatan,BANTAENG,sama,BANTAENG,Mei,54.2961733,18.3903988,Rendah
+Sulawesi Selatan,BARRU,sama,BARRU,Juli,74.5090909,19.8947727,Sedang
+Sulawesi Selatan,BONE,sama,BONE,September,90.2235609,30.6810547,Tinggi
+Sulawesi Selatan,BULUKUMBA,sama,BULUKUMBA,Juli,50.0330357,14.9665476,Rendah
+Sulawesi Selatan,ENREKANG,sama,ENREKANG,Mei,56.1732627,16.7048129,Rendah
+Sulawesi Selatan,ENREKANG,sama,ENREKANG,Juni,68.7296296,38.1714815,Sedang
+Sulawesi Selatan,Gowa,sama,Gowa,November,61.48185418,23.34385908,Sedang
+Sulawesi Selatan,Gowa,sama,Gowa,Desember,57.69809524,22.54809524,Rendah
+Sulawesi Selatan,JENEPONTO,sama,JENEPONTO,Mei,45.8347181,11.4122439,Rendah
+Sulawesi Selatan,KEPULAUAN SELAYAR,sama,KEPULAUAN SELAYAR,November,59.78299234,17.8718245,Sedang
+Sulawesi Selatan,Kota Makassar,sama,Kota Makassar,April,41.4477678,20.1643452,Rendah
+Sulawesi Selatan,Kota Makassar,sama,Kota Makassar,November,63.9733485,30.08540967,Sedang
+Sulawesi Selatan,KOTA PAREPARE,sama,KOTA PAREPARE,Juli,71.2570455,21.3686364,Sedang
+Sulawesi Selatan,LUWU TIMUR,sama,LUWU TIMUR,Oktober,69.3826069,24.09520602,Sedang
+Sulawesi Selatan,LUWU UTARA,sama,LUWU UTARA,Oktober,65.80233017,24.54812222,Sedang
+Sulawesi Selatan,MAROS,sama,MAROS,Oktober,84.19832264,23.74522717,Tinggi
+Sulawesi Selatan,KOTA PALOPO,sama,KOTA PALOPO,Oktober,44.17626725,22.27123548,Rendah
+Sulawesi Selatan,PANGKAJENE DAN KEPULAUAN,sama,PANGKAJENE DAN KEPULAUAN,September,69.2292181,23.7644753,Sedang
+Sulawesi Selatan,LUWU,sama,LUWU,Oktober,70.67290803,25.30362803,Sedang
+Sulawesi Selatan,PINRANG,sama,PINRANG,Juli,54.9402857,14.9365714,Rendah
+Sulawesi Selatan,SIDENRENG RAPPANG,sama,SIDENRENG RAPPANG,Juli,81.4548196,27.1483663,Tinggi
+Sulawesi Selatan,SINJAI,sama,SINJAI,Juli,39.6579783,13.7101677,Rendah
+Sulawesi Selatan,SOPPENG,sama,SOPPENG,September,68.7653029,18.5709888,Sedang
+Sulawesi Selatan,TAKALAR,sama,TAKALAR,April,43.3483541,15.8892316,Rendah
+Sulawesi Selatan,TAKALAR,sama,TAKALAR,November,94.34982824,28.02518084,Tinggi
+Sulawesi Selatan,TANA TORAJA,sama,TANA TORAJA,Agustus,46.9123863,10.5918383,Rendah
+Sulawesi Selatan,TORAJA UTARA,sama,TORAJA UTARA,Agustus,32.8771061,11.6299392,Rendah
+Sulawesi Selatan,WAJO,sama,WAJO,September,66.0010765,22.810467,Sedang
+Sulawesi Tengah,KOTA PALU,sama,KOTA PALU,November,61.8875,20.77583333,Sedang
+Sulawesi Tengah,PARIGI MOUTONG,sama,PARIGI MOUTONG,November,62.18686456,20.30287256,Sedang
+Sulawesi Tengah,TOLI TOLI,sama,TOLI TOLI,November,73.24869497,19.48400777,Sedang
+Sulawesi Tengah,TOLI TOLI,sama,TOLI TOLI,Desember,110.7583333,35.57791667,Tinggi
+Sulawesi Tenggara,BUTON,sama,BUTON,November,84.5575,19.09875,Tinggi
+Sulawesi Tenggara,BUTON UTARA,sama,BUTON UTARA,November,48.70611111,4.256843434,Rendah
+Sulawesi Tenggara,BUTON UTARA,sama,BUTON UTARA,Desember,46.742,11.186,Rendah
+Sulawesi Tenggara,KOLAKA,sama,KOLAKA,Desember,98.72032258,23.13483871,Tinggi
+Sulawesi Tenggara,KOLAKA UTARA,sama,KOLAKA UTARA,November,80.31,18.43694444,Tinggi
+Sulawesi Tenggara,KONAWE KEPULAUAN,sama,KONAWE KEPULAUAN,Desember,76.20166667,16.6625,Tinggi
+Sulawesi Tenggara,KOTA BAU BAU,sama,KOTA BAU BAU,November,109.4307692,26.59358974,Tinggi
+Sulawesi Tenggara,KOTA KENDARI,sama,KOTA KENDARI,Oktober,109.771099,41.11216818,Tinggi
+Sulawesi Tenggara,WAKATOBI,sama,WAKATOBI,November,39.952,11.335,Rendah
+Sulawesi Utara,BOLAANG MONGONDOW SELATAN,sama,BOLAANG MONGONDOW SELATAN,Oktober,105.3736848,27.70000412,Tinggi
+Sulawesi Utara,BOLAANG MONGONDOW TIMUR,sama,BOLAANG MONGONDOW TIMUR,Oktober,83.12461358,23.268226,Tinggi
+Sulawesi Utara,BOLAANG MONGONDOW UTARA,sama,BOLAANG MONGONDOW UTARA,September,60.1946834,12.2832997,Sedang
+Sulawesi Utara,KEPULAUAN SANGIHE,sama,KEPULAUAN SANGIHE,Agustus,49.4544982,17.0580106,Rendah
+Sulawesi Utara,KOTA BITUNG,sama,KOTA BITUNG,Oktober,47.44128148,18.59514815,Rendah
+Sulawesi Utara,KOTA BITUNG,sama,KOTA BITUNG,November,53.94614379,18.04785948,Rendah
+Sulawesi Utara,KOTA TOMOHON,sama,KOTA TOMOHON,Juli,66.9557692,20.5207692,Sedang
+Sulawesi Utara,MINAHASA,sama,MINAHASA,Mei,120.46,33.274,Tinggi
+Sulawesi Utara,MINAHASA,sama,MINAHASA,Juni,98.9,15.6433333,Tinggi
+Sulawesi Utara,MINAHASA,sama,MINAHASA,September,68.9786161,15.7594978,Sedang
+Sulawesi Utara,MINAHASA TENGGARA,sama,MINAHASA TENGGARA,Oktober,67.50452118,22.27684096,Sedang
+Sulawesi Utara,MINAHASA UTARA,sama,MINAHASA UTARA,Oktober,75.74009564,19.38945732,Tinggi
+Sulawesi Utara,MINAHASA UTARA,sama,MINAHASA UTARA,November,71.72606061,18.085,Sedang
+Sulawesi Utara,BOLAANG MONGONDOW,sama,BOLAANG MONGONDOW,September,99.2273046,18.9938102,Tinggi
+Sulawesi Utara,KOTA KOTAMOBAGU,sama,KOTA KOTAMOBAGU,Oktober,40.87687459,18.32736139,Rendah
+Sulawesi Utara,Kota Manado,sama,Kota Manado,Mei,51.5188889,21.6588889,Rendah
+Sulawesi Utara,Kota Manado,sama,Kota Manado,Juni,46.6433333,28.61,Rendah
+Sulawesi Utara,Kota Manado,sama,Kota Manado,Oktober,50.29716835,22.37788079,Rendah
+Sulawesi Utara,MINAHASA SELATAN,sama,MINAHASA SELATAN,Oktober,72.32068844,20.72912875,Sedang
+Sumatera Barat,KOTA BUKITTINGGI,sama,KOTA BUKITTINGGI,November,47.71904762,26.62380952,Rendah
+Sumatera Barat,Kota Padang,sama,Kota Padang,Oktober,49.03923077,22.53384615,Rendah
+Sumatera Barat,KOTA PADANG PANJANG,sama,KOTA PADANG PANJANG,November,58.08388889,25.52,Rendah
+Sumatera Barat,KOTA PAYAKUMBUH,sama,KOTA PAYAKUMBUH,November,54.07466667,20.73333333,Rendah
+Sumatera Barat,PASAMAN BARAT,sama,PASAMAN BARAT,Oktober,59.45529412,16.54117647,Sedang
+Sumatera Barat,SOLOK SELATAN,sama,SOLOK SELATAN,Oktober,111.1226667,23.352,Tinggi
+Sumatera Selatan,Kota Palembang,sama,Kota Palembang,November,47.35363636,32.24727273,Rendah
+Sumatera Selatan,OGAN KOMERING ULU,sama,OGAN KOMERING ULU,Oktober,52.16833333,27.46583333,Rendah
+Sumatera Selatan,OGAN KOMERING ULU SELATAN,sama,OGAN KOMERING ULU SELATAN,Oktober,70.62666667,23.29416667,Sedang
+Sumatera Selatan,MUSI BANYUASIN,sama,MUSI BANYUASIN,September,44.2733333,27.3225,Rendah
+Sumatera Utara,DAIRI,sama,DAIRI,Agustus,47.025625,15.925625,Rendah
+Sumatera Utara,HUMBANG HASUNDUTAN,sama,HUMBANG HASUNDUTAN,Juli,43.6021053,14.4668421,Rendah
+Sumatera Utara,KARO,sama,KARO,Agustus,47.69125,22.775,Rendah
+Sumatera Utara,KOTA PADANG SIDEMPUAN,sama,KOTA PADANG SIDEMPUAN,Agustus,75.303125,22.795625,Sedang
+Sumatera Utara,KOTA SIBOLGA,sama,KOTA SIBOLGA,Agustus,82.2525,25.176875,Tinggi
+Sumatera Utara,LABUHANBATU,sama,LABUHANBATU,Juli,66.21875,21.64625,Sedang
+Sumatera Utara,LABUHANBATU SELATAN,sama,LABUHANBATU SELATAN,Juli,57.288125,16.831875,Rendah
+Sumatera Utara,LABUHANBATU UTARA,sama,LABUHANBATU UTARA,Juli,51.8185,17.032,Rendah
+Sumatera Utara,PADANG LAWAS,sama,PADANG LAWAS,Agustus,61.3792857,14.9857143,Sedang
+Sumatera Utara,PADANG LAWAS UTARA,sama,PADANG LAWAS UTARA,Agustus,67.94625,19.26875,Sedang
+Sumatera Utara,SAMOSIR,sama,SAMOSIR,Juli,73.2025,14.98875,Sedang
+Sumatera Utara,TAPANULI SELATAN,sama,TAPANULI SELATAN,Agustus,52.5615385,11.83,Rendah
+Sumatera Utara,TAPANULI TENGAH,sama,TAPANULI TENGAH,Agustus,63.725,16.685,Sedang
+Sumatera Utara,Tapanuli Utara,sama,Tapanuli Utara,Juli,50.741875,21.10625,Rendah
+Sumatera Utara,KOTA GUNUNGSITOLI,sama,KOTA GUNUNGSITOLI,Oktober,52.22480005,20.12393813,Rendah
+Sumatera Utara,NIAS,sama,NIAS,Oktober,44.88608844,6.635377551,Rendah
